@@ -6,8 +6,8 @@ Base URL : ec2-52-78-154-227.ap-northeast-2.compute.amazonaws.com
 
 **회원**
 - [/api/signup - 회원가입](https://github.com/TeamDoD/GREENLINK-Server/wiki/회원가입)
-- [/api/signin - 아이디 중복검사](https://github.com/TeamDoD/GREENLINK-Server/wiki/아이디-중복검사)
-- [/api/signin - 닉네임 중복검사](https://github.com/TeamDoD/GREENLINK-Server/wiki/닉네임-중복검사)
+- [/api/checkid - 아이디 중복검사](https://github.com/TeamDoD/GREENLINK-Server/wiki/아이디-중복검사)
+- [/api/checknick - 닉네임 중복검사](https://github.com/TeamDoD/GREENLINK-Server/wiki/닉네임-중복검사)
 - [/api/signin - 로그인](https://github.com/TeamDoD/GREENLINK-Server/wiki/로그인)
 
 
