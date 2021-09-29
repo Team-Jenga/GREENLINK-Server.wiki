@@ -23,3 +23,5 @@ Base URL : ec2-52-78-154-227.ap-northeast-2.compute.amazonaws.com
 - [/api/event - 캠페인 조회](https://github.com/TeamDoD/GREENLINK-Server/wiki/캠페인-조회)
 - [/api/event/{event_id} - 캠페인 상세조회](https://github.com/TeamDoD/GREENLINK-Server/wiki/캠페인-상세조회)
 - [/api/event - 캠페인 게시](https://github.com/TeamDoD/GREENLINK-Server/wiki/캠페인-게시) 
+- [/api/event/{event_id} - 캠페인 수정](https://github.com/TeamDoD/GREENLINK-Server/wiki/캠페인-수정)
+- [/api/event/{event_id} - 캠페인 삭제](https://github.com/TeamDoD/GREENLINK-Server/wiki/캠페인-삭제)
