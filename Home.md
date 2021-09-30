@@ -12,6 +12,8 @@ Base URL : ec2-52-78-154-227.ap-northeast-2.compute.amazonaws.com
 - [/api/signin - 로그인](https://github.com/TeamDoD/GREENLINK-Server/wiki/로그인)
 - [/api/findid - 아이디 찾기](https://github.com/TeamDoD/GREENLINK-Server/wiki/아이디-찾기)
 - [/api/findpw - 비밀번호 찾기](https://github.com/TeamDoD/GREENLINK-Server/wiki/비밀번호-찾기)
+- [/api/member/{member_id} - 내정보 조회](https://github.com/TeamDoD/GREENLINK-Server/wiki/내정보-조회)
+
 
 
 
